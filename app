@@ -1,0 +1,1 @@
+npx create-expo-app project-gold --template
